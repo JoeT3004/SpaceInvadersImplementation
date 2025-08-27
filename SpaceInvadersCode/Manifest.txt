@@ -1,0 +1,67 @@
+AlienSpawner.java
+Purpose: Responsible for creating and spawning aliens at specified positions. Uses the GameFactory for enemy types.
+Java Pattern or Principle Included: Factory, Single Responsibility.
+
+Bullet.java
+Purpose: Represents the player’s bullet. Handles movement and rendering.
+Java Pattern or Principle Included: Single Responsibility.
+
+BulletCollisionHandler.java
+Purpose: Handles collisions between player bullets and enemies, removes enemies gives points.
+Java Pattern or Principle Included: Chain of Responsibility, Open/Closed Principle.
+
+CollisionHandler.java
+Purpose: Abstract class that supports chaining for multiple collision scenarios.
+Java Pattern or Principle Included: Chain of Responsibility.
+
+Enemy.java
+Purpose: Manages movement, image switching, shooting bullets for invaders/aliens. Different alien types have distinct point values.
+Java Pattern or Principle Included: Factory, Single Responsibility, Open/Closed Principle.
+
+EnemyBullet.java
+Purpose: Represents bullets shot by enemies. Handles movement and rendering.
+Java Pattern or Principle Included: Single Responsibility.
+
+EnemyBulletCollisionHandler.java
+Purpose: Handles collisions between enemy bullets and the player. Manages player life and game state transitions.
+Java Pattern or Principle Included: Chain of Responsibility, Open/Closed Principle.
+
+Explosion.java
+Purpose: Represents an explosion effect displayed when entities are destroyed. Manages animation and expiration.
+Java Pattern or Principle Included: Single Responsibility.
+
+Game.java
+Purpose: Main class managing game logic & loop. Manages the game screen and rendering, while making sure it is a single instance of the screen
+Java Pattern or Principle Included: Singleton, Open/Closed Principle.
+
+GameFactory.java
+Purpose: Factory class for creating game objects (player, enemies, bullets). Manages object creation logic for multiple types.
+Java Pattern or Principle Included: Factory, Open/Closed Principle.
+
+GameObject.java
+Purpose: Base class for all game objects. Provides shared values such as position, bounds, and rendering.
+Java Pattern or Principle Included: Single Responsibility.
+
+InputHandler.java
+Purpose: Handles keyboard input for player controls.
+Java Pattern or Principle Included: Single Responsibility.
+
+Main.java
+Purpose: Entry point for the game using JFrame. Initializes and starts the game loop from game.java
+Java Pattern or Principle Included: Single Responsibility.
+
+Player.java
+Purpose: Represents the player. Manages movement, life count, and rendering.
+Java Pattern or Principle Included: Single Responsibility.
+
+PlayerCollisionHandler.java
+Purpose: Handles collisions between the player and enemy bullets.
+Java Pattern or Principle Included: Chain of Responsibility, Open/Closed Principle.
+
+ResourceLoader.java
+Purpose: Loads resources such as images used in the game.
+Java Pattern or Principle Included: Single Responsibility.
+
+Scoreboard.java
+Purpose: Tracks and displays the player's score.
+Java Pattern or Principle Included: Single Responsibility.
